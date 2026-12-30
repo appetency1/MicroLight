@@ -1,0 +1,12 @@
+# 构建产物与本地缓存
+uniapp/MicroLight/unpackage/
+node_modules/
+tools/qa-out/
+tools/preview/
+
+# 本地数据与证书
+data/
+certs/
+*.zip
+*.local-backup
+.workbuddy/

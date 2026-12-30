@@ -1,0 +1,1318 @@
+{
+  "version": "v1.1",
+  "total_items": 60,
+  "segments": [
+    {
+      "segment": 1,
+      "range": [
+        "Q01",
+        "Q30"
+      ],
+      "construct": "兴趣 RIASEC 6 维",
+      "item_count": 30,
+      "scored": 30
+    },
+    {
+      "segment": 2,
+      "range": [
+        "Q31",
+        "Q60"
+      ],
+      "construct": "工作方式/价值/约束/效度",
+      "item_count": 30,
+      "scored": 26
+    }
+  ],
+  "scale": {
+    "type": "likert5",
+    "anchors": [
+      "完全不想做",
+      "不太想做",
+      "说不上",
+      "有点想做",
+      "很想做"
+    ],
+    "min": 1,
+    "max": 5
+  },
+  "agree5": {
+    "anchors": [
+      "完全不符合",
+      "比较不符合",
+      "说不上",
+      "比较符合",
+      "完全符合"
+    ]
+  },
+  "dimensions": {
+    "R": "实务型：偏好操作实物、设备、工具，从可见成果获得满足",
+    "I": "研究型：偏好拆解问题、找规律、验证假设",
+    "A": "艺术型：偏好原创产出、审美表达、非结构化创作",
+    "S": "助人型：偏好与人互动并直接改善他人处境",
+    "E": "企业型：偏好说服、组织、推动他人达成目标",
+    "C": "常规型：偏好流程、秩序、精确与可重复"
+  },
+  "axes": {
+    "independence": "独立倾向 高=偏自己推进",
+    "change": "变化倾向 高=偏变化",
+    "depth": "深度倾向 高=偏长时间钻研",
+    "ambiguity": "模糊容忍 高=能接受目标不清"
+  },
+  "values": [
+    "income",
+    "stability",
+    "freedom",
+    "growth",
+    "creation",
+    "impact",
+    "relationship",
+    "recognition"
+  ],
+  "constraints": [
+    "learning_cost",
+    "location",
+    "income_expect",
+    "stability_need",
+    "family",
+    "time"
+  ],
+  "scoring": {
+    "interest": {
+      "reverseFormula": "5 - raw",
+      "forwardFormula": "raw - 1",
+      "maxPerDimension": 20,
+      "normalize": "sum / 20 * 100",
+      "range": [
+        0,
+        100
+      ],
+      "missingPolicy": "按该维度已答题均分补齐，并置 has_missing=true"
+    },
+    "axis": "sum(options.score) 该轴 3 题 / 9 * 100",
+    "value": "sum(score) 每值出现 2 次 / 6 * 100",
+    "constraint": "不归一化，保留 0~3 原始分作为边界阈值",
+    "validity": "不计入任何维度分"
+  },
+  "items": [
+    {
+      "id": "Q01",
+      "dim": "R",
+      "reverse": false,
+      "facet": "操作实物",
+      "text": "一把摇晃的椅子，拆开看看是哪颗螺丝松了",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q02",
+      "dim": "I",
+      "reverse": false,
+      "facet": "数据追因",
+      "text": "一份五千行的表格里有几处对不上，找出原因",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q03",
+      "dim": "A",
+      "reverse": false,
+      "facet": "视觉原创",
+      "text": "为一场校园活动设计海报，反复改到满意",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q04",
+      "dim": "S",
+      "reverse": false,
+      "facet": "情绪劳动",
+      "text": "花一小时听朋友讲烦心事，帮他把情绪理顺",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q05",
+      "dim": "E",
+      "reverse": false,
+      "facet": "影响他人",
+      "text": "说服一群原本不感兴趣的人接受你的方案",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q06",
+      "dim": "C",
+      "reverse": false,
+      "facet": "建立秩序",
+      "text": "把一堆杂乱的文件按规则命名归档",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q07",
+      "dim": "R",
+      "reverse": true,
+      "facet": "脱离实物",
+      "text": "全程只讨论方案，不用碰任何实物",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q08",
+      "dim": "I",
+      "reverse": false,
+      "facet": "求知内驱",
+      "text": "花一整个下午，只为了弄明白一个原理",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q09",
+      "dim": "A",
+      "reverse": false,
+      "facet": "文字表达",
+      "text": "写一个三百字的故事，让读者有情绪",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q10",
+      "dim": "S",
+      "reverse": false,
+      "facet": "教学助人",
+      "text": "把一个知识点讲到完全不懂的人也能听懂",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q11",
+      "dim": "E",
+      "reverse": false,
+      "facet": "组织推进",
+      "text": "从场地到流程，独自推一场五十人的活动",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q12",
+      "dim": "C",
+      "reverse": false,
+      "facet": "精确耐烦",
+      "text": "逐条核对两张表格的数据是否完全一致",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q13",
+      "dim": "I",
+      "reverse": true,
+      "facet": "被给定答案",
+      "text": "方法别人已经定好，你只负责照着执行",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q14",
+      "dim": "A",
+      "reverse": false,
+      "facet": "跨媒介审美",
+      "text": "给一段视频重新配乐，让节奏和画面更搭",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q15",
+      "dim": "S",
+      "reverse": false,
+      "facet": "主动支持",
+      "text": "带新来的同学熟悉环境，告诉他各种门道",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q16",
+      "dim": "E",
+      "reverse": false,
+      "facet": "竞争担当",
+      "text": "带队参加一场比赛，压力大但想赢",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q17",
+      "dim": "C",
+      "reverse": false,
+      "facet": "流程优化",
+      "text": "把一件重复的事整理成标准流程",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q18",
+      "dim": "R",
+      "reverse": false,
+      "facet": "按图施工",
+      "text": "跟着教程把一堆零件装成一个能用的东西",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q19",
+      "dim": "A",
+      "reverse": true,
+      "facet": "无表达空间",
+      "text": "按现成模板一字不改地做出一份东西",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q20",
+      "dim": "I",
+      "reverse": false,
+      "facet": "批判检视",
+      "text": "读一份很长的报告，判断结论站不站得住",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q21",
+      "dim": "S",
+      "reverse": false,
+      "facet": "高强度照护",
+      "text": "在志愿活动里照顾一群小朋友一整天",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q22",
+      "dim": "E",
+      "reverse": false,
+      "facet": "破冰谈判",
+      "text": "主动去找一个陌生机构谈合作",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q23",
+      "dim": "C",
+      "reverse": false,
+      "facet": "长期一致",
+      "text": "长期维护一份清单，从不漏项",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q24",
+      "dim": "S",
+      "reverse": true,
+      "facet": "无人际接触",
+      "text": "独自完成一项完全不用和人打交道的工作",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q25",
+      "dim": "R",
+      "reverse": false,
+      "facet": "户外野外",
+      "text": "在户外待一天，测量并记录一片区域的地形",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q26",
+      "dim": "E",
+      "reverse": true,
+      "facet": "让渡主导",
+      "text": "把决定权交给别人，自己只负责执行",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q27",
+      "dim": "A",
+      "reverse": false,
+      "facet": "空间氛围",
+      "text": "重新布置一间房，让它有某种氛围",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q28",
+      "dim": "I",
+      "reverse": false,
+      "facet": "假设验证",
+      "text": "设计一个小实验，验证 A 是不是导致 B",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q29",
+      "dim": "R",
+      "reverse": false,
+      "facet": "故障排查",
+      "text": "一台设备出了故障，拆开找出坏掉的零件",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q30",
+      "dim": "C",
+      "reverse": true,
+      "facet": "耐受无序",
+      "text": "在一个没有规则、流程随时会变的环境里做事",
+      "type": "activity_likert",
+      "segment": 1
+    },
+    {
+      "id": "Q31",
+      "type": "situational",
+      "axis": "independence",
+      "text": "小组作业没人分工，你会先——",
+      "options": [
+        {
+          "key": "A",
+          "label": "自己把任务拆好，直接分给大家",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "挑自己最擅长的一块，先做起来",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "提议先开个会，一起定分工",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "等别人开口，谁提就跟谁做",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q32",
+      "type": "situational",
+      "axis": "change",
+      "text": "两种工作放在你面前，你选——",
+      "options": [
+        {
+          "key": "A",
+          "label": "每半年就要重新学一套新的",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "看变化是不是我感兴趣的方向",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "大方向稳定，偶尔变一下",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "每年做的事都差不多",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q33",
+      "type": "situational",
+      "axis": "independence",
+      "text": "一份工作连续两周只有你一个人做，没有同事交流——",
+      "options": [
+        {
+          "key": "A",
+          "label": "挺自在，效率反而更高",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "还行，希望有人定期同步一下",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "有点闷，希望有人一起讨论",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "会很难受，我需要有人在旁边",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q34",
+      "type": "situational",
+      "axis": "depth",
+      "text": "有两件事要做，你更愿意——",
+      "options": [
+        {
+          "key": "A",
+          "label": "连续四小时不被打断地做一件",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "先集中四小时，再处理消息",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "穿插着来，能换换脑子",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "一小时来一个新消息，节奏快",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q35",
+      "type": "situational",
+      "axis": "ambiguity",
+      "text": "老师只说「做一份关于城市交通的东西」，没要求也没标准——",
+      "options": [
+        {
+          "key": "A",
+          "label": "自己定一个方向和标准，先做出来",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "先做几版不同的，看哪个对",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "找同学商量出一个共识",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "去找老师问清楚到底想要什么",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q36",
+      "type": "situational",
+      "axis": "change",
+      "text": "项目做到一半，方向被推翻重来，你的第一反应——",
+      "options": [
+        {
+          "key": "A",
+          "label": "有点兴奋，正好换条路试试",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "先算一下损失，再决定情不情愿",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "无所谓，听安排",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "很烦，前面的活白干了",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q37",
+      "type": "validity",
+      "subtype": "directed",
+      "text": "这道题用来检查有没有认真读题。请选择「不太想做」，其它选项都不算对。",
+      "scale": "likert5",
+      "expectedKey": "2",
+      "failPenalty": 1,
+      "segment": 2
+    },
+    {
+      "id": "Q38",
+      "type": "situational",
+      "axis": "independence",
+      "text": "遇到一个从没做过的任务，你的第一反应——",
+      "options": [
+        {
+          "key": "A",
+          "label": "自己先摸索，卡住了再问",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "先看别人怎么做的，再自己上手",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "找个人一起琢磨",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "直接问人要现成的方法",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q39",
+      "type": "situational",
+      "axis": "depth",
+      "text": "做一件事时被打断，最难受的是——",
+      "options": [
+        {
+          "key": "A",
+          "label": "思路断了，要重新捡起来",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "手上的进度卡住了",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "没什么，我本来也容易分心",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "不难受，我更喜欢随时有人找我",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q40",
+      "type": "situational",
+      "axis": "ambiguity",
+      "text": "一份任务的需求写得很模糊——",
+      "options": [
+        {
+          "key": "A",
+          "label": "按自己的理解先做，做完再对",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "猜一个最可能的，同时留后路",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "拉上相关的人一起把需求聊清楚",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "追问到需求完全清楚为止",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q41",
+      "type": "situational",
+      "axis": "change",
+      "text": "你更喜欢哪种节奏——",
+      "options": [
+        {
+          "key": "A",
+          "label": "每天都有新情况，计划随时改",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "忙一阵闲一阵，有起伏就行",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "大方向稳定，细节常有变化",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "一切按计划走，很少意外",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q42",
+      "type": "situational",
+      "axis": "depth",
+      "text": "学一个新东西，你更享受——",
+      "options": [
+        {
+          "key": "A",
+          "label": "花几个月钻到很深，能跟人讲透",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "看这东西值不值得深钻",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "学到能用的程度就够",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "快速过一遍，先知道个大概",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q43",
+      "type": "situational",
+      "axis": "ambiguity",
+      "text": "哪种情况让你更不舒服——",
+      "options": [
+        {
+          "key": "A",
+          "label": "规则太细，每一步都被规定死",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "有人一直盯着进度",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "反复改需求",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "目标不清，不知道做到什么程度算完",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q44",
+      "type": "forced_choice",
+      "pair": [
+        "income",
+        "stability"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "收入高，但可能不太稳定",
+          "score": {
+            "income": 3,
+            "stability": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向收入",
+          "score": {
+            "income": 2,
+            "stability": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向稳定",
+          "score": {
+            "income": 1,
+            "stability": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "稳定，收入一般也可以",
+          "score": {
+            "income": 0,
+            "stability": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q45",
+      "type": "forced_choice",
+      "pair": [
+        "freedom",
+        "growth"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "自己说了算，但没人带你",
+          "score": {
+            "freedom": 3,
+            "growth": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向自由",
+          "score": {
+            "freedom": 2,
+            "growth": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向成长",
+          "score": {
+            "freedom": 1,
+            "growth": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "有人带能成长，但要听安排",
+          "score": {
+            "freedom": 0,
+            "growth": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q46",
+      "type": "forced_choice",
+      "pair": [
+        "creation",
+        "impact"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "做出别人没做过的东西",
+          "score": {
+            "creation": 3,
+            "impact": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向创造",
+          "score": {
+            "creation": 2,
+            "impact": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向影响",
+          "score": {
+            "creation": 1,
+            "impact": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "让更多人因为这件事而改变",
+          "score": {
+            "creation": 0,
+            "impact": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q47",
+      "type": "validity",
+      "subtype": "social_desirability",
+      "text": "我从来不会因为心情不好而对别人态度变差。",
+      "scale": "agree5",
+      "anchors": [
+        "完全不符合",
+        "比较不符合",
+        "说不上",
+        "比较符合",
+        "完全符合"
+      ],
+      "flagIfGte": 4,
+      "weight": 0.5,
+      "segment": 2
+    },
+    {
+      "id": "Q48",
+      "type": "forced_choice",
+      "pair": [
+        "relationship",
+        "recognition"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "同事关系融洽、氛围好",
+          "score": {
+            "relationship": 3,
+            "recognition": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向关系",
+          "score": {
+            "relationship": 2,
+            "recognition": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向认可",
+          "score": {
+            "relationship": 1,
+            "recognition": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "被认可、有地位",
+          "score": {
+            "relationship": 0,
+            "recognition": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q49",
+      "type": "forced_choice",
+      "pair": [
+        "income",
+        "freedom"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "收入更高，但要按别人的节奏",
+          "score": {
+            "income": 3,
+            "freedom": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向收入",
+          "score": {
+            "income": 2,
+            "freedom": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向自由",
+          "score": {
+            "income": 1,
+            "freedom": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "时间自由，收入少一点",
+          "score": {
+            "income": 0,
+            "freedom": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q50",
+      "type": "forced_choice",
+      "pair": [
+        "stability",
+        "growth"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "稳定、可预期",
+          "score": {
+            "stability": 3,
+            "growth": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向稳定",
+          "score": {
+            "stability": 2,
+            "growth": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向成长",
+          "score": {
+            "stability": 1,
+            "growth": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "有机会快速成长，但要冒险",
+          "score": {
+            "stability": 0,
+            "growth": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q51",
+      "type": "forced_choice",
+      "pair": [
+        "impact",
+        "relationship"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "做的事能影响很多人",
+          "score": {
+            "impact": 3,
+            "relationship": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向影响",
+          "score": {
+            "impact": 2,
+            "relationship": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向关系",
+          "score": {
+            "impact": 1,
+            "relationship": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "身边的人因为我过得更好",
+          "score": {
+            "impact": 0,
+            "relationship": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q52",
+      "type": "validity",
+      "subtype": "overclaiming",
+      "text": "下面这些做项目的方法，哪些你真的用过？（可多选，也可以都不选）",
+      "multi": true,
+      "options": [
+        {
+          "key": "A",
+          "label": "先列大纲，再分工",
+          "real": true
+        },
+        {
+          "key": "B",
+          "label": "用共享文档同步进度",
+          "real": true
+        },
+        {
+          "key": "C",
+          "label": "每周固定复盘一次",
+          "real": true
+        },
+        {
+          "key": "D",
+          "label": "逆向锚定排期法",
+          "real": false
+        }
+      ],
+      "fabricatedKey": "D",
+      "weight": 1,
+      "segment": 2
+    },
+    {
+      "id": "Q53",
+      "type": "forced_choice",
+      "pair": [
+        "creation",
+        "recognition"
+      ],
+      "text": "如果只能选一个，你更要——",
+      "options": [
+        {
+          "key": "A",
+          "label": "做出自己满意的东西",
+          "score": {
+            "creation": 3,
+            "recognition": 0
+          }
+        },
+        {
+          "key": "B",
+          "label": "略微偏向创造",
+          "score": {
+            "creation": 2,
+            "recognition": 1
+          }
+        },
+        {
+          "key": "C",
+          "label": "略微偏向认可",
+          "score": {
+            "creation": 1,
+            "recognition": 2
+          }
+        },
+        {
+          "key": "D",
+          "label": "被更多人认可",
+          "score": {
+            "creation": 0,
+            "recognition": 3
+          }
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q54",
+      "type": "boundary",
+      "construct": "learning_cost",
+      "text": "一份工作需要你先投入两年学习才能入门，期间收入很低。",
+      "options": [
+        {
+          "key": "A",
+          "label": "可以接受",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "看这个方向值不值",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "最多接受一年",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "不能接受，我需要尽快有收入",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q55",
+      "type": "boundary",
+      "construct": "location",
+      "text": "工作地点这件事——",
+      "options": [
+        {
+          "key": "A",
+          "label": "只要能做这件事，去哪都行",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "可以离开家，但希望在大城市",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "最好在离家近的城市",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "必须在家乡",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q56",
+      "type": "boundary",
+      "construct": "income_expect",
+      "text": "起步阶段的收入，你能接受——",
+      "options": [
+        {
+          "key": "A",
+          "label": "够生活就行，我更看重成长",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "略低于同龄人也可以",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "要和同龄人差不多",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "必须明显高于同龄人",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q57",
+      "type": "validity",
+      "subtype": "social_desirability",
+      "text": "我做出的每个决定，都是经过仔细考虑的。",
+      "scale": "agree5",
+      "anchors": [
+        "完全不符合",
+        "比较不符合",
+        "说不上",
+        "比较符合",
+        "完全符合"
+      ],
+      "flagIfGte": 4,
+      "weight": 0.5,
+      "segment": 2
+    },
+    {
+      "id": "Q58",
+      "type": "boundary",
+      "construct": "stability_need",
+      "text": "工作的稳定性——",
+      "options": [
+        {
+          "key": "A",
+          "label": "不稳定也能接受，我更怕无聊",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "希望相对稳定，但不排斥变化",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "需要比较稳定",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "必须非常稳定",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q59",
+      "type": "boundary",
+      "construct": "family",
+      "text": "家里对你未来工作的期待——",
+      "options": [
+        {
+          "key": "A",
+          "label": "没有明确期待，我自己定",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "有期待，但可以沟通",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "期待比较强，我基本会听",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "必须按家里的安排",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    },
+    {
+      "id": "Q60",
+      "type": "boundary",
+      "construct": "time",
+      "text": "每周能投入在工作上的时间——",
+      "options": [
+        {
+          "key": "A",
+          "label": "愿意投入很多，前期拼一拼",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "label": "正常强度，偶尔加班可以",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "label": "希望时间规律，尽量不加班",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "label": "必须有大量自己的时间",
+          "score": 0
+        }
+      ],
+      "segment": 2
+    }
+  ]
+}
